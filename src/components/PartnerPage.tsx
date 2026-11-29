@@ -237,7 +237,7 @@ export default function PartnerPage() {
               {pending ? 'Creating account…' : `Create ${roleMeta?.title.toLowerCase()} account`}
             </button>
             <p className="login-terms">
-              Your account and orders are saved on the Foodly server, so you can sign in from any
+              Your account and orders are saved on the Order Machi server, so you can sign in from any
               device.
             </p>
           </form>

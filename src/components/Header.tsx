@@ -19,7 +19,7 @@ function Logo() {
           fill="#fff"
         />
       </svg>
-      <span className="brand-word">Foodly</span>
+      <span className="brand-word">Order Machi</span>
     </span>
   );
 }
@@ -47,7 +47,7 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="header-inner container">
-        <Link to="/" className="brand-link" aria-label="Foodly home">
+        <Link to="/" className="brand-link" aria-label="Order Machi home">
           <Logo />
         </Link>
 

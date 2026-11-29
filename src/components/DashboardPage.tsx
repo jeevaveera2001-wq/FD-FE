@@ -155,7 +155,7 @@ export default function DashboardPage() {
     return (
       <div className="container empty-page">
         <h2>Loading your dashboard…</h2>
-        <p>Verifying your partner session with the Foodly API.</p>
+        <p>Verifying your partner session with the Order Machi API.</p>
       </div>
     );
   }
@@ -261,7 +261,7 @@ export default function DashboardPage() {
         <div className="dash-top">
           <div>
             <button type="button" className="link-button" onClick={() => navigate('/')}>
-              ← Back to Foodly
+              ← Back to Order Machi
             </button>
             <h1>{partner.businessName}</h1>
             <p className="dash-sub">

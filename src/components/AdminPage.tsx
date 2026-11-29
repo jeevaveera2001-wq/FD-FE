@@ -33,7 +33,7 @@ export default function AdminPage() {
   return (
     <div className="container admin-login">
       <div className="admin-login-card">
-        <span className="mart-promo-tag">FOODLY ADMIN</span>
+        <span className="mart-promo-tag">ORDER MACHI ADMIN</span>
         <h1>Platform control centre</h1>
         <p>
           Super admin access covers customers, restaurants, stores, delivery partners, orders and

@@ -55,7 +55,7 @@ export default function HomePage() {
             <div className="hero-copy">
               <h1>
                 Order food &amp; groceries. Discover best restaurants.{' '}
-                <span>Foodly it!</span>
+                <span>Order Machi!</span>
               </h1>
               <form
                 className="hero-form"

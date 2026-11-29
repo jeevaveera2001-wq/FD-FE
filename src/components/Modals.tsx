@@ -200,7 +200,7 @@ export function LoginModal() {
             <p className="login-lead">
               {mode === 'login'
                 ? 'Sign in with your phone number and password to order and track deliveries.'
-                : 'Create a Foodly account with your phone number. It takes a few seconds.'}
+                : 'Create an Order Machi account with your phone number. It takes a few seconds.'}
             </p>
             <form className="login-form" onSubmit={(event) => void submit(event)}>
               {mode === 'signup' && (
@@ -262,7 +262,7 @@ export function LoginModal() {
               }}
             >
               {mode === 'login'
-                ? 'New to Foodly? Create an account'
+                ? 'New to Order Machi? Create an account'
                 : 'Already have an account? Sign in'}
             </button>
             <p className="login-terms">

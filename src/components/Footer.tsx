@@ -4,7 +4,7 @@ import { cities } from '../data';
 const columns = [
   {
     title: 'Company',
-    links: ['About us', 'Careers', 'Team', 'Foodly One', 'Foodly Instamart', 'Foodly Genie'],
+    links: ['About us', 'Careers', 'Team', 'Order Machi One', 'Order Machi Instamart', 'Order Machi Genie'],
   },
   {
     title: 'Contact us',
@@ -38,7 +38,7 @@ const partnerDashboards: Record<string, string> = {
 };
 
 const linkTarget = (link: string) => {
-  if (link === 'Foodly Instamart') return '/instamart';
+  if (link === 'Order Machi Instamart') return '/instamart';
   if (partnerDashboards[link]) return partnerDashboards[link];
   if (link === 'Help & Support') return '/#help';
   if (['Dharmapuri', 'Salem', 'Krishnagiri'].includes(link)) {
@@ -62,7 +62,7 @@ export default function Footer() {
                     fill="#fff"
                   />
                 </svg>
-                <span className="brand-word">Foodly</span>
+                <span className="brand-word">Order Machi</span>
               </span>
             </Link>
                           <p className="footer-tagline">
@@ -103,7 +103,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} Foodly Technologies Pvt. Ltd. All rights reserved.</span>
+          <span>© {new Date().getFullYear()} Order Machi Technologies Pvt. Ltd. All rights reserved.</span>
           <div className="footer-social">
             <span>Facebook</span>
             <span>Instagram</span>

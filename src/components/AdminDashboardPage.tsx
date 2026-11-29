@@ -94,7 +94,7 @@ export default function AdminDashboardPage() {
   return (
     <div className="admin-shell">
       <aside className="admin-side">
-        <span className="admin-brand">Foodly Admin</span>
+        <span className="admin-brand">Order Machi Admin</span>
         <nav className="admin-nav">
           {(
             [

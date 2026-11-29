@@ -60,7 +60,7 @@ const request = async <T>(path: string, options: RequestOptions = {}): Promise<T
       body: options.body === undefined ? undefined : JSON.stringify(options.body),
     });
   } catch {
-    throw new ApiError('Cannot reach the Foodly API. Is the server running on port 5100?', 0);
+    throw new ApiError('Cannot reach the Order Machi API. Is the server running on port 5100?', 0);
   }
 
   let payload: ApiEnvelope<T> & { message?: string } | null = null;
