@@ -47,7 +47,7 @@ export default function AdminPage() {
               type="email"
               value={email}
               onChange={(event) => setEmail(event.target.value)}
-              placeholder="admin@order-machi.in"
+              placeholder="admin@example.com"
               autoComplete="username"
               required
             />
