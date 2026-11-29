@@ -9,7 +9,7 @@ export const API_BASE = (
   (import.meta.env.VITE_API_URL as string | undefined) ?? fallbackBase
 ).replace(/\/$/, '');
 
-const TOKEN_KEY = 'foodly.partnerToken';
+const TOKEN_KEY = 'orderMachi.partnerToken';
 
 export const getToken = (): string | null => {
   try {
@@ -115,7 +115,7 @@ export type CreateOrderInput = {
   items: { id?: string; name: string; qty: number; price: number }[];
 };
 
-const CUSTOMER_TOKEN_KEY = 'foodly.customerToken';
+const CUSTOMER_TOKEN_KEY = 'orderMachi.customerToken';
 
 export const getCustomerToken = (): string | null => {
   try {
@@ -134,7 +134,7 @@ export const setCustomerToken = (token: string | null): void => {
   }
 };
 
-const ADMIN_TOKEN_KEY = 'foodly.adminToken';
+const ADMIN_TOKEN_KEY = 'orderMachi.adminToken';
 
 export const getAdminToken = (): string | null => {
   try {

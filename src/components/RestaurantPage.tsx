@@ -107,7 +107,7 @@ export default function RestaurantPage() {
           <div className="offer-box">
             <span className="offer-box-label">OFFER</span>
             <strong>Flat ₹50 OFF</strong>
-            <small>Use code FOODLY50</small>
+            <small>Use code ORDERMACHI50</small>
           </div>
         </div>
       </section>

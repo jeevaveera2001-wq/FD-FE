@@ -14,7 +14,7 @@ type GoogleMaps = {
 declare global {
   interface Window {
     google?: { maps?: GoogleMaps };
-    __foodlyGoogleMaps?: Promise<void>;
+    __orderMachiGoogleMaps?: Promise<void>;
     gm_authFailure?: () => void;
   }
 }
@@ -37,9 +37,9 @@ const RIDER_ICON =
 
 const loadGoogleMaps = (): Promise<void> => {
   if (window.google?.maps) return Promise.resolve();
-  if (window.__foodlyGoogleMaps) return window.__foodlyGoogleMaps;
+  if (window.__orderMachiGoogleMaps) return window.__orderMachiGoogleMaps;
 
-  window.__foodlyGoogleMaps = new Promise((resolve, reject) => {
+  window.__orderMachiGoogleMaps = new Promise((resolve, reject) => {
     const script = document.createElement('script');
     script.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(
       GOOGLE_MAPS_KEY ?? '',
@@ -48,14 +48,14 @@ const loadGoogleMaps = (): Promise<void> => {
     script.defer = true;
     script.onload = () => resolve();
     script.onerror = () => {
-      window.__foodlyGoogleMaps = undefined;
+      window.__orderMachiGoogleMaps = undefined;
       script.remove();
       reject(new Error('Google Maps failed to load'));
     };
     document.head.appendChild(script);
   });
 
-  return window.__foodlyGoogleMaps;
+  return window.__orderMachiGoogleMaps;
 };
 
 function GoogleLiveMap({

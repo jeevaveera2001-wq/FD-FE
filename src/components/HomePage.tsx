@@ -112,7 +112,7 @@ export default function HomePage() {
             <PercentIcon width={22} height={22} />
             <div>
               <strong>50% OFF up to ₹100</strong>
-              <span>Use code FOODLY50</span>
+              <span>Use code ORDERMACHI50</span>
             </div>
           </div>
           <div className="offer-card">

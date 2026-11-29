@@ -138,14 +138,14 @@ const toPartner = (account: ApiPartner): Partner => ({
 });
 
 export function StoreProvider({ children }: { children: ReactNode }) {
-  const [cart, setCart] = useState<Cart | null>(() => readJSON<Cart | null>('foodly.cart', null));
+  const [cart, setCart] = useState<Cart | null>(() => readJSON<Cart | null>('orderMachi.cart', null));
   const [martCart, setMartCart] = useState<Record<string, number>>(() =>
-    readJSON<Record<string, number>>('foodly.martCart', {}),
+    readJSON<Record<string, number>>('orderMachi.martCart', {}),
   );
   const [apiCatalogue, setApiCatalogue] = useState<ApiMartCatalogue | null>(null);
   const [partnerRestaurants, setPartnerRestaurants] = useState<Restaurant[]>([]);
   const [location, setLocationState] = useState<string>(() => {
-    const stored = readJSON<string>('foodly.location', '');
+    const stored = readJSON<string>('orderMachi.location', '');
     return serviceCities.some((city) => stored.includes(city.name)) ? stored : 'Fairlands, Salem';
   });
   const [addresses, setAddresses] = useState<Address[]>([]);
@@ -163,15 +163,15 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const toastTimer = useRef<number | null>(null);
 
   useEffect(() => {
-    localStorage.setItem('foodly.cart', JSON.stringify(cart));
+    localStorage.setItem('orderMachi.cart', JSON.stringify(cart));
   }, [cart]);
 
   useEffect(() => {
-    localStorage.setItem('foodly.martCart', JSON.stringify(martCart));
+    localStorage.setItem('orderMachi.martCart', JSON.stringify(martCart));
   }, [martCart]);
 
   useEffect(() => {
-    localStorage.setItem('foodly.location', JSON.stringify(location));
+    localStorage.setItem('orderMachi.location', JSON.stringify(location));
   }, [location]);
 
   /* Seeded Instamart stores and products, persisted in MongoDB. */
