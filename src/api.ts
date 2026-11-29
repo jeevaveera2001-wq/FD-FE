@@ -229,6 +229,8 @@ export type ApiTrack = {
   address: string;
   placedAt: string;
   destination: { lat: number; lng: number };
+  store: { lat: number; lng: number };
+  rider: { name: string; city: string; rating: number } | null;
   riderLocation: { lat: number; lng: number; at: string } | null;
   statusHistory: { status: PartnerOrder['status']; at: string }[];
 };

@@ -15,6 +15,7 @@ import { LocationModal, LoginModal, Toast } from './components/Modals';
 
 import PartnerPage from './components/PartnerPage';
 import RestaurantPage from './components/RestaurantPage';
+import RiderPage from './components/RiderPage';
 import SearchPage from './components/SearchPage';
 import TrackPage from './components/TrackPage';
 import { useStore } from './store';
@@ -58,6 +59,7 @@ export default function App() {
           <Route path="/partner" element={<Navigate to="/partner/rider" replace />} />
           <Route path="/partner/:role" element={<PartnerPage />} />
           <Route path="/track/:orderNo" element={<TrackPage />} />
+          <Route path="/rider/:orderNo" element={<RiderPage />} />
           <Route path="/dashboard/:role" element={<DashboardPage />} />
           <Route path="*" element={<HomePage />} />
         </Routes>
